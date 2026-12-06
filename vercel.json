@@ -1,0 +1,728 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/gift-boxes",
+      "destination": "/catalogue"
+    },
+    {
+      "source": "/gift-boxes/:slug",
+      "destination": "/catalogue"
+    },
+    {
+      "source": "/gifting/:slug",
+      "destination": "/gifting"
+    },
+    {
+      "source": "/school/:slug",
+      "destination": "/school"
+    },
+    {
+      "source": "/office/:slug",
+      "destination": "/office"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "style",
+          "value": "With Jar"
+        }
+      ],
+      "destination": "/gift-boxes/with-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "style",
+          "value": "With Jar"
+        }
+      ],
+      "destination": "/gift-boxes/with-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "2"
+        }
+      ],
+      "destination": "/gift-boxes/2-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "2"
+        }
+      ],
+      "destination": "/gift-boxes/2-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "3"
+        }
+      ],
+      "destination": "/gift-boxes/3-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "3"
+        }
+      ],
+      "destination": "/gift-boxes/3-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "4"
+        }
+      ],
+      "destination": "/gift-boxes/4-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "4"
+        }
+      ],
+      "destination": "/gift-boxes/4-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "6"
+        }
+      ],
+      "destination": "/gift-boxes/6-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "jars",
+          "value": "6"
+        }
+      ],
+      "destination": "/gift-boxes/6-jar",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Mithai Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/mithai-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Mithai Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/mithai-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Top Bottom Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/top-bottom-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Top Bottom Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/top-bottom-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Corrugated Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/corrugated-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Corrugated Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/corrugated-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Collapsible Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/collapsible-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Collapsible Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/collapsible-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Acrylic Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/acrylic-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        },
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Acrylic Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/acrylic-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        }
+      ],
+      "destination": "/gift-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gift Boxes"
+        }
+      ],
+      "destination": "/gift-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Suitcase Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/suitcase-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Suitcase Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/suitcase-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Rattan Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/rattan-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Rattan Boxes"
+        }
+      ],
+      "destination": "/gift-boxes/rattan-boxes",
+      "permanent": true
+    },
+    {
+      "source": "/gifting.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Paper Bags"
+        }
+      ],
+      "destination": "/gifting/paper-bags",
+      "permanent": true
+    },
+    {
+      "source": "/gifting",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Paper Bags"
+        }
+      ],
+      "destination": "/gifting/paper-bags",
+      "permanent": true
+    },
+    {
+      "source": "/gifting.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Gift Wrapping Paper"
+        }
+      ],
+      "destination": "/gifting/wrapping-paper",
+      "permanent": true
+    },
+    {
+      "source": "/gifting",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Gift Wrapping Paper"
+        }
+      ],
+      "destination": "/gifting/wrapping-paper",
+      "permanent": true
+    },
+    {
+      "source": "/gifting.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Trays \\& Baskets"
+        }
+      ],
+      "destination": "/gifting/trays-and-baskets",
+      "permanent": true
+    },
+    {
+      "source": "/gifting",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Trays \\& Baskets"
+        }
+      ],
+      "destination": "/gifting/trays-and-baskets",
+      "permanent": true
+    },
+    {
+      "source": "/gifting.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Jars"
+        }
+      ],
+      "destination": "/gifting/jars",
+      "permanent": true
+    },
+    {
+      "source": "/gifting",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Jars"
+        }
+      ],
+      "destination": "/gifting/jars",
+      "permanent": true
+    },
+    {
+      "source": "/school.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "School Essentials"
+        }
+      ],
+      "destination": "/school/school-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/school",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "School Essentials"
+        }
+      ],
+      "destination": "/school/school-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/school.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Art Papers"
+        }
+      ],
+      "destination": "/school/art-papers",
+      "permanent": true
+    },
+    {
+      "source": "/school",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Art Papers"
+        }
+      ],
+      "destination": "/school/art-papers",
+      "permanent": true
+    },
+    {
+      "source": "/school.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Craft Papers"
+        }
+      ],
+      "destination": "/school/craft-papers",
+      "permanent": true
+    },
+    {
+      "source": "/school",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Craft Papers"
+        }
+      ],
+      "destination": "/school/craft-papers",
+      "permanent": true
+    },
+    {
+      "source": "/office.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Office Essentials"
+        }
+      ],
+      "destination": "/office/office-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/office",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Office Essentials"
+        }
+      ],
+      "destination": "/office/office-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/office.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Filing and Organisation"
+        }
+      ],
+      "destination": "/office/filing-and-organisation",
+      "permanent": true
+    },
+    {
+      "source": "/office",
+      "has": [
+        {
+          "type": "query",
+          "key": "type",
+          "value": "Filing and Organisation"
+        }
+      ],
+      "destination": "/office/filing-and-organisation",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gifting"
+        }
+      ],
+      "destination": "/gifting",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Gifting"
+        }
+      ],
+      "destination": "/gifting",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "School Products"
+        }
+      ],
+      "destination": "/school",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "School Products"
+        }
+      ],
+      "destination": "/school",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Office Products"
+        }
+      ],
+      "destination": "/office",
+      "permanent": true
+    },
+    {
+      "source": "/catalogue",
+      "has": [
+        {
+          "type": "query",
+          "key": "category",
+          "value": "Office Products"
+        }
+      ],
+      "destination": "/office",
+      "permanent": true
+    }
+  ]
+}
